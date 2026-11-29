@@ -1,12 +1,12 @@
 {
   "totals": {
-    "library": 145,
+    "library": 147,
     "finished": 96,
-    "inProgress": 22,
-    "notStarted": 28,
+    "inProgress": 23,
+    "notStarted": 29,
     "finishedHours": 1494,
-    "libraryHours": 2363,
-    "libraryDays": 98,
+    "libraryHours": 2414,
+    "libraryDays": 101,
     "narrators": 128,
     "authors": 30,
     "seriesStarted": 17
@@ -210,6 +210,11 @@
       "finished": 4
     },
     {
+      "title": "The Remembrance of Earth's Past",
+      "owned": 3,
+      "finished": 0
+    },
+    {
       "title": "The Licanius Trilogy",
       "owned": 3,
       "finished": 2
@@ -235,12 +240,12 @@
       "finished": 0
     },
     {
-      "title": "Audible Iliad & Odyssey",
+      "title": "Iliad & Odyssey",
       "owned": 2,
       "finished": 0
     },
     {
-      "title": "Iliad & Odyssey",
+      "title": "Audible Iliad & Odyssey",
       "owned": 2,
       "finished": 0
     },

@@ -213,8 +213,8 @@
     "purchaseDate": "2026-11-12T18:03:24.595Z",
     "finished": false,
     "percentComplete": 48,
-    "finishedAt": "2026-12-05T07:37:53.659Z",
-    "lastActivityAt": "2026-12-05T07:37:53.659Z",
+    "finishedAt": "2026-12-05T17:33:49.006Z",
+    "lastActivityAt": "2026-12-05T17:33:49.006Z",
     "rating": {
       "overall": 4.7,
       "narration": 4.9,
@@ -1270,7 +1270,7 @@
       "overall": 5,
       "narration": 4.9,
       "story": 4.9,
-      "count": 8000
+      "count": 8100
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51JFEMoRTmL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0F14RVHWN"
@@ -2840,7 +2840,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 36400
+      "count": 36500
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51kOQeaXbAL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09ZJ82C7Y"
@@ -2873,7 +2873,7 @@
       "overall": 4.9,
       "narration": 4.9,
       "story": 4.8,
-      "count": 318400
+      "count": 318500
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51POf8gOyLL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08G9PRS1K"
@@ -3028,7 +3028,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 33900
+      "count": 34000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09GCYRZRQ"
@@ -3105,7 +3105,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 43000
+      "count": 43100
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0934GTSGT"
@@ -3144,7 +3144,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 75300
+      "count": 75400
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08V8B2CGV"
@@ -3858,7 +3858,7 @@
       "overall": 4.9,
       "narration": 4.9,
       "story": 4.8,
-      "count": 24300
+      "count": 24400
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51CnE-ehS4L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09WB2V33H"

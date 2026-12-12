@@ -175,14 +175,14 @@
     "releaseDate": "2026-09-10",
     "purchaseDate": "2026-11-12T18:05:02.170Z",
     "finished": false,
-    "percentComplete": 12,
-    "finishedAt": "2026-12-11T22:46:56.711Z",
-    "lastActivityAt": "2026-12-11T22:46:56.711Z",
+    "percentComplete": 36,
+    "finishedAt": "2026-12-12T08:38:26.067Z",
+    "lastActivityAt": "2026-12-12T08:38:26.067Z",
     "rating": {
       "overall": 4.7,
       "narration": 4.9,
       "story": 4.6,
-      "count": 6700
+      "count": 6800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0H8SY9QMX"
@@ -419,7 +419,7 @@
       "overall": 4.4,
       "narration": 4.7,
       "story": 4.2,
-      "count": 10800
+      "count": 10900
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0HDFGKSTL"
@@ -586,7 +586,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 7700
+      "count": 7800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51XVeo9KqOL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0H4LKXP2C"
@@ -962,11 +962,11 @@
     ],
     "series": [
       {
-        "title": "Iliad & Odyssey",
+        "title": "Audible Iliad & Odyssey",
         "sequence": "1"
       },
       {
-        "title": "Audible Iliad & Odyssey",
+        "title": "Iliad & Odyssey",
         "sequence": "1"
       }
     ],
@@ -1056,7 +1056,7 @@
       "overall": 4.7,
       "narration": 4.9,
       "story": 4.7,
-      "count": 8800
+      "count": 8900
     },
     "coverUrl": "https://m.media-amazon.com/images/I/411me2ykf6L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0DK3ZV4XR"
@@ -1219,7 +1219,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 35400
+      "count": 35500
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51QkyISCzbL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0FXY6DVJS"
@@ -1556,7 +1556,7 @@
       "overall": 4.3,
       "narration": 4.5,
       "story": 4.3,
-      "count": 2700
+      "count": 2800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51WqzWiKo7L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0DWC5SRXV"
@@ -1700,7 +1700,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 300
+      "count": 400
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51GhuTQ7y0L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0DWVBTHZM"
@@ -2711,7 +2711,7 @@
     "finishedAt": "2025-12-17T17:42:08.562Z",
     "lastActivityAt": "2025-12-17T17:42:08.562Z",
     "rating": {
-      "overall": 4.3,
+      "overall": 4.4,
       "narration": 4.6,
       "story": 4.6,
       "count": 200
@@ -2952,7 +2952,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 26600
+      "count": 26700
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51qfZAq2J4L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0CDXWSS5D"
@@ -3028,7 +3028,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 34300
+      "count": 34400
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09GCYRZRQ"
@@ -3105,7 +3105,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 43500
+      "count": 43600
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0934GTSGT"
@@ -3144,7 +3144,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 76300
+      "count": 76400
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08V8B2CGV"

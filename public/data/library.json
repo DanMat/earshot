@@ -175,9 +175,9 @@
     "releaseDate": "2026-09-10",
     "purchaseDate": "2026-11-12T18:05:02.170Z",
     "finished": false,
-    "percentComplete": 36,
-    "finishedAt": "2026-12-12T08:38:26.067Z",
-    "lastActivityAt": "2026-12-12T08:38:26.067Z",
+    "percentComplete": 70,
+    "finishedAt": "2026-12-13T09:18:14.535Z",
+    "lastActivityAt": "2026-12-13T09:18:14.535Z",
     "rating": {
       "overall": 4.7,
       "narration": 4.9,
@@ -293,7 +293,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.7,
-      "count": 74900
+      "count": 75000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/516OMBlJD7L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B01N17THEO"
@@ -419,7 +419,7 @@
       "overall": 4.4,
       "narration": 4.7,
       "story": 4.2,
-      "count": 10900
+      "count": 11000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0HDFGKSTL"
@@ -962,11 +962,11 @@
     ],
     "series": [
       {
-        "title": "Audible Iliad & Odyssey",
+        "title": "Iliad & Odyssey",
         "sequence": "1"
       },
       {
-        "title": "Iliad & Odyssey",
+        "title": "Audible Iliad & Odyssey",
         "sequence": "1"
       }
     ],
@@ -1270,7 +1270,7 @@
       "overall": 5,
       "narration": 4.9,
       "story": 4.9,
-      "count": 8100
+      "count": 8200
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51JFEMoRTmL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0F14RVHWN"
@@ -1307,7 +1307,7 @@
       "overall": 4.7,
       "narration": 4.9,
       "story": 4.8,
-      "count": 1400
+      "count": 1500
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51kU3yteEkL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0FB4BPCML"
@@ -1340,7 +1340,7 @@
       "overall": 4.6,
       "narration": 4.8,
       "story": 4.5,
-      "count": 72000
+      "count": 72100
     },
     "coverUrl": "https://m.media-amazon.com/images/I/419rQcegOyL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/059334023X"
@@ -1522,7 +1522,7 @@
       "overall": 4.3,
       "narration": 4.4,
       "story": 4.2,
-      "count": 26000
+      "count": 26100
     },
     "coverUrl": "https://m.media-amazon.com/images/I/41ca2pXECyL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B00WNBF0RM"
@@ -2840,7 +2840,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 36900
+      "count": 37000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51kOQeaXbAL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09ZJ82C7Y"
@@ -2873,7 +2873,7 @@
       "overall": 4.9,
       "narration": 4.9,
       "story": 4.8,
-      "count": 318900
+      "count": 319000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51POf8gOyLL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08G9PRS1K"
@@ -2912,7 +2912,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 32700
+      "count": 32800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51rtjss07uL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0DK282SYV"
@@ -3067,7 +3067,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.8,
-      "count": 41700
+      "count": 41800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B094XCNV6G"
@@ -3105,7 +3105,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 43600
+      "count": 43700
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0934GTSGT"
@@ -3144,7 +3144,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 76400
+      "count": 76600
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08V8B2CGV"
@@ -3161,12 +3161,12 @@
     ],
     "series": [
       {
-        "title": "The Mistborn Saga",
-        "sequence": "1"
-      },
-      {
         "title": "The Cosmere",
         "sequence": ""
+      },
+      {
+        "title": "The Mistborn Saga",
+        "sequence": "1"
       }
     ],
     "genres": [
@@ -3295,7 +3295,7 @@
       "overall": 4.6,
       "narration": 4.8,
       "story": 4.6,
-      "count": 2700
+      "count": 2800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/417086yn20L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0DJ3H33MK"
@@ -5681,11 +5681,11 @@
     ],
     "series": [
       {
-        "title": "Harry Potter",
+        "title": "Wizarding World Collection",
         "sequence": "2"
       },
       {
-        "title": "Wizarding World Collection",
+        "title": "Harry Potter",
         "sequence": "2"
       }
     ],

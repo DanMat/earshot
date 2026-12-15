@@ -174,10 +174,10 @@
     "runtimeMin": 502,
     "releaseDate": "2026-09-10",
     "purchaseDate": "2026-11-12T18:05:02.170Z",
-    "finished": false,
-    "percentComplete": 70,
-    "finishedAt": "2026-12-13T09:18:14.535Z",
-    "lastActivityAt": "2026-12-13T09:18:14.535Z",
+    "finished": true,
+    "percentComplete": 99,
+    "finishedAt": "2026-12-15T03:44:15.282Z",
+    "lastActivityAt": "2026-12-15T03:44:15.282Z",
     "rating": {
       "overall": 4.7,
       "narration": 4.9,
@@ -256,7 +256,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.7,
-      "count": 43100
+      "count": 43200
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51-tilFI-eL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B088C4DBYP"
@@ -419,7 +419,7 @@
       "overall": 4.4,
       "narration": 4.7,
       "story": 4.2,
-      "count": 11000
+      "count": 11100
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0HDFGKSTL"
@@ -1219,7 +1219,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 35500
+      "count": 35600
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51QkyISCzbL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0FXY6DVJS"
@@ -1893,7 +1893,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 800
+      "count": 900
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51fs5qgjKGL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0CKY5V8Z2"
@@ -1940,7 +1940,7 @@
       "overall": 4.9,
       "narration": 4.9,
       "story": 4.9,
-      "count": 900
+      "count": 1000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/514iKPikKHL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0CGFYB9ZZ"
@@ -2027,15 +2027,15 @@
     "runtimeMin": 451,
     "releaseDate": "2023-04-03",
     "purchaseDate": "2026-04-02T11:52:51.984Z",
-    "finished": false,
+    "finished": true,
     "percentComplete": 98,
-    "finishedAt": "2026-10-27T00:46:05.477Z",
-    "lastActivityAt": "2026-10-27T00:46:05.477Z",
+    "finishedAt": "2026-12-15T04:27:37.176Z",
+    "lastActivityAt": "2026-12-15T04:27:37.176Z",
     "rating": {
       "overall": 4.7,
       "narration": 4.8,
       "story": 4.7,
-      "count": 1400
+      "count": 1500
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51pBZZt7UiL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0BVGTFDWN"
@@ -2840,7 +2840,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 37000
+      "count": 37100
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51kOQeaXbAL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09ZJ82C7Y"
@@ -2873,7 +2873,7 @@
       "overall": 4.9,
       "narration": 4.9,
       "story": 4.8,
-      "count": 319000
+      "count": 319100
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51POf8gOyLL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08G9PRS1K"
@@ -2952,7 +2952,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 26700
+      "count": 26800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51qfZAq2J4L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0CDXWSS5D"
@@ -2982,10 +2982,10 @@
     "runtimeMin": 1370,
     "releaseDate": "2025-09-09",
     "purchaseDate": "2025-09-24T00:59:45.307Z",
-    "finished": false,
+    "finished": true,
     "percentComplete": 0,
-    "finishedAt": "2026-11-08T13:36:51.385Z",
-    "lastActivityAt": "2026-11-08T13:36:51.385Z",
+    "finishedAt": "2026-12-15T04:29:23.490Z",
+    "lastActivityAt": "2026-12-15T04:29:23.490Z",
     "rating": {
       "overall": 4.4,
       "narration": 4.7,
@@ -3028,7 +3028,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 34400
+      "count": 34500
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09GCYRZRQ"
@@ -3067,7 +3067,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.8,
-      "count": 41800
+      "count": 41900
     },
     "coverUrl": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B094XCNV6G"
@@ -3105,7 +3105,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 43700
+      "count": 43800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0934GTSGT"
@@ -3144,7 +3144,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 76600
+      "count": 76800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08V8B2CGV"
@@ -3895,7 +3895,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 3800
+      "count": 3900
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51896Os87yL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0DM9LMPRH"
@@ -5681,11 +5681,11 @@
     ],
     "series": [
       {
-        "title": "Wizarding World Collection",
+        "title": "Harry Potter",
         "sequence": "2"
       },
       {
-        "title": "Harry Potter",
+        "title": "Wizarding World Collection",
         "sequence": "2"
       }
     ],

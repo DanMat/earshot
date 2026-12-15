@@ -1,14 +1,14 @@
 {
   "totals": {
     "library": 147,
-    "finished": 97,
-    "inProgress": 24,
+    "finished": 100,
+    "inProgress": 22,
     "notStarted": 27,
-    "finishedHours": 1506,
+    "finishedHours": 1545,
     "libraryHours": 2414,
     "libraryDays": 101,
     "narrators": 128,
-    "authors": 30,
+    "authors": 31,
     "seriesStarted": 17
   },
   "busiestMonth": {
@@ -17,7 +17,7 @@
   },
   "span": {
     "first": "2024-09-01T10:12:27.626Z",
-    "last": "2026-12-11T06:31:24.844Z"
+    "last": "2026-12-15T04:29:23.490Z"
   },
   "topNarrators": [
     {
@@ -25,12 +25,12 @@
       "count": 13
     },
     {
-      "name": "Travis Baldree",
+      "name": "Ray Porter",
       "count": 10
     },
     {
-      "name": "Ray Porter",
-      "count": 9
+      "name": "Travis Baldree",
+      "count": 10
     },
     {
       "name": "Jeff Hays",
@@ -83,6 +83,10 @@
       "count": 13
     },
     {
+      "name": "Dennis E. Taylor",
+      "count": 8
+    },
+    {
       "name": "Matt Dinniman",
       "count": 8
     },
@@ -95,16 +99,12 @@
       "count": 8
     },
     {
-      "name": "Dennis E. Taylor",
-      "count": 7
-    },
-    {
       "name": "J.K. Rowling",
       "count": 7
     },
     {
       "name": "Pierce Brown",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Rebecca Cantrell",
@@ -122,15 +122,15 @@
   "topGenres": [
     {
       "name": "Science Fiction & Fantasy",
-      "count": 76
+      "count": 78
     },
     {
       "name": "Literature & Fiction",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Mystery, Thriller & Suspense",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Children's Audiobooks",
@@ -167,7 +167,7 @@
     {
       "title": "Red Rising",
       "owned": 11,
-      "finished": 5
+      "finished": 6
     },
     {
       "title": "Dungeon Crawler Carl",
@@ -192,7 +192,7 @@
     {
       "title": "Bobiverse",
       "owned": 6,
-      "finished": 5
+      "finished": 6
     },
     {
       "title": "The Dresden Files",
@@ -272,7 +272,7 @@
   ],
   "byMonth": {
     "2026-11": 8,
-    "2026-12": 1,
+    "2026-12": 4,
     "2026-10": 6,
     "2026-09": 2,
     "2026-08": 2,

@@ -2,8 +2,8 @@
   "totals": {
     "library": 147,
     "finished": 100,
-    "inProgress": 22,
-    "notStarted": 27,
+    "inProgress": 23,
+    "notStarted": 26,
     "finishedHours": 1545,
     "libraryHours": 2414,
     "libraryDays": 101,
@@ -240,12 +240,12 @@
       "finished": 0
     },
     {
-      "title": "Iliad & Odyssey",
+      "title": "Audible Iliad & Odyssey",
       "owned": 2,
       "finished": 0
     },
     {
-      "title": "Audible Iliad & Odyssey",
+      "title": "Iliad & Odyssey",
       "owned": 2,
       "finished": 0
     },

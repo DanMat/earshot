@@ -25,9 +25,9 @@
     "releaseDate": "2016-09-20",
     "purchaseDate": "2026-11-29T01:48:50.856Z",
     "finished": false,
-    "percentComplete": 0,
-    "finishedAt": null,
-    "lastActivityAt": null,
+    "percentComplete": 8,
+    "finishedAt": "2026-12-23T13:35:02.654Z",
+    "lastActivityAt": "2026-12-23T13:35:02.654Z",
     "rating": {
       "overall": 4.6,
       "narration": 4.7,
@@ -63,9 +63,9 @@
     "releaseDate": "2015-08-11",
     "purchaseDate": "2026-11-29T01:48:42.439Z",
     "finished": false,
-    "percentComplete": 92,
-    "finishedAt": "2026-12-22T10:35:53.613Z",
-    "lastActivityAt": "2026-12-22T10:35:53.613Z",
+    "percentComplete": 99,
+    "finishedAt": "2026-12-23T03:17:50.065Z",
+    "lastActivityAt": "2026-12-23T03:17:50.065Z",
     "rating": {
       "overall": 4.6,
       "narration": 4.5,
@@ -1219,7 +1219,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 36200
+      "count": 36300
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51QkyISCzbL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0FXY6DVJS"
@@ -2197,7 +2197,7 @@
       "overall": 4.8,
       "narration": 4.8,
       "story": 4.8,
-      "count": 14700
+      "count": 14800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51iWZRnlRmL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0BXTL5Y9C"
@@ -2681,7 +2681,7 @@
       "overall": 4.5,
       "narration": 4.5,
       "story": 4.6,
-      "count": 4700
+      "count": 4800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51Uu+LszhBL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0CH1L61BG"
@@ -2840,7 +2840,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 37600
+      "count": 37700
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51kOQeaXbAL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09ZJ82C7Y"
@@ -2912,7 +2912,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 33200
+      "count": 33300
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51rtjss07uL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0DK282SYV"
@@ -2952,7 +2952,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 27200
+      "count": 27300
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51qfZAq2J4L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0CDXWSS5D"
@@ -3067,7 +3067,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.8,
-      "count": 42600
+      "count": 42700
     },
     "coverUrl": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B094XCNV6G"
@@ -3105,7 +3105,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 44500
+      "count": 44600
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0934GTSGT"
@@ -3144,7 +3144,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 78100
+      "count": 78300
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08V8B2CGV"
@@ -3161,12 +3161,12 @@
     ],
     "series": [
       {
-        "title": "The Cosmere",
-        "sequence": ""
-      },
-      {
         "title": "The Mistborn Saga",
         "sequence": "1"
+      },
+      {
+        "title": "The Cosmere",
+        "sequence": ""
       }
     ],
     "genres": [
@@ -4188,7 +4188,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 29300
+      "count": 29400
     },
     "coverUrl": "https://m.media-amazon.com/images/I/5198zmGSkrL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/1039400205"

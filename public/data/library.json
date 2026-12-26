@@ -25,9 +25,9 @@
     "releaseDate": "2016-09-20",
     "purchaseDate": "2026-11-29T01:48:50.856Z",
     "finished": false,
-    "percentComplete": 31,
-    "finishedAt": "2026-12-25T12:31:58.030Z",
-    "lastActivityAt": "2026-12-25T12:31:58.030Z",
+    "percentComplete": 41,
+    "finishedAt": "2026-12-26T08:22:31.225Z",
+    "lastActivityAt": "2026-12-26T08:22:31.225Z",
     "rating": {
       "overall": 4.6,
       "narration": 4.7,
@@ -1219,7 +1219,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 36400
+      "count": 36500
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51QkyISCzbL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0FXY6DVJS"
@@ -2123,7 +2123,7 @@
       "overall": 4.9,
       "narration": 4.9,
       "story": 4.9,
-      "count": 5900
+      "count": 6000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51qW73k+gWL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0F14P2632"
@@ -2445,7 +2445,7 @@
     "rating": {
       "overall": 4.1,
       "narration": 4.4,
-      "story": 4.1,
+      "story": 4,
       "count": 1000
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51MhdxJBN8L._SL500_.jpg",
@@ -2840,7 +2840,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 37800
+      "count": 37900
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51kOQeaXbAL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B09ZJ82C7Y"
@@ -3105,7 +3105,7 @@
       "overall": 4.9,
       "narration": 5,
       "story": 4.9,
-      "count": 44700
+      "count": 44800
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B0934GTSGT"
@@ -3144,7 +3144,7 @@
       "overall": 4.8,
       "narration": 4.9,
       "story": 4.8,
-      "count": 78500
+      "count": 78600
     },
     "coverUrl": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg",
     "audibleUrl": "https://www.audible.com/pd/B08V8B2CGV"
